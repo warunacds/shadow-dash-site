@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shadow Dash: Endless Run</title>
+<meta name="description" content="A calm one-tap endless runner through an endless paper-cut sunset. Flip floor to ceiling, dodge the gaps, collect orbs, and beat your best. Free, no ads, no tracking." />
+<style>
+  :root {
+    --sky-top: #1a0e08;
+    --sky-mid: #5c2e18;
+    --sky-warm: #a8522a;
+    --sky-glow: #e88a3a;
+    --sun: #ffc56a;
+    --light: #fff4d6;
+    --text: #f5e6d0;
+    --accent: #d4956a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--text);
+    background: linear-gradient(180deg, #1a0e08 0%, #2d1810 18%, #5c2e18 40%, #a8522a 62%, #e88a3a 80%, #ffc56a 92%, #fff4d6 100%);
+    min-height: 100vh;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  header {
+    text-align: center;
+    padding: 110px 24px 70px;
+  }
+  h1 {
+    font-size: clamp(44px, 12vw, 84px);
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: var(--text);
+    text-shadow: 0 2px 30px rgba(0,0,0,0.4);
+  }
+  h1 .dash { color: var(--accent); }
+  .tagline {
+    margin-top: 14px;
+    font-size: clamp(16px, 4vw, 22px);
+    color: var(--text);
+    opacity: 0.85;
+    font-style: italic;
+  }
+  .pill {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 8px 18px;
+    border: 1px solid rgba(212,149,106,0.5);
+    border-radius: 999px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    color: var(--light);
+    background: rgba(13,7,5,0.25);
+  }
+  section { padding: 36px 0; }
+  h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--light);
+  }
+  p { margin-bottom: 14px; }
+  ul { list-style: none; }
+  li {
+    padding: 8px 0 8px 28px;
+    position: relative;
+  }
+  li::before {
+    content: "\2022";
+    position: absolute;
+    left: 6px;
+    color: var(--sun);
+    font-size: 20px;
+    line-height: 1.4;
+  }
+  .card {
+    background: rgba(13,7,5,0.28);
+    border: 1px solid rgba(245,230,208,0.12);
+    border-radius: 16px;
+    padding: 28px 30px;
+  }
+  a { color: var(--light); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: var(--sun); }
+  .support-email {
+    font-size: 20px;
+    font-weight: 700;
+  }
+  footer {
+    text-align: center;
+    padding: 50px 24px 70px;
+    font-size: 13px;
+    color: rgba(13,7,5,0.7);
+  }
+  footer a { color: rgba(13,7,5,0.85); }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Shadow<span class="dash"> Dash</span></h1>
+    <div class="tagline">Flip, dash, chase the sunset.</div>
+    <div class="pill">Free &middot; No ads &middot; No tracking</div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <p>Shadow Dash is a one-tap endless runner set in a hand-cut paper world at golden hour. You play a small shadow running through an endless sunset &mdash; and your only move is a tap.</p>
+      <p>Tap anywhere to flip between the floor and the ceiling. Time it right to slip past the gaps, glide through the light, and gather the glowing orbs that drift across the sky. Miss a gap and you fall. That's the whole game &mdash; simple to pick up, hard to put down.</p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <ul>
+        <li>One-tap controls &mdash; flip between floor and ceiling, that's it</li>
+        <li>A calm, meditative paper-cut art style bathed in warm sunset color</li>
+        <li>Endless, procedurally generated world &mdash; no two runs are the same</li>
+        <li>Difficulty that ramps gently as you go: faster speed, tighter gaps</li>
+        <li>Collectible orbs for bonus distance</li>
+        <li>Local best-score tracking and recent-run history</li>
+        <li>Plays fully offline</li>
+      </ul>
+    </section>
+
+    <section id="support">
+      <h2>Support</h2>
+      <div class="card">
+        <p>Questions, bugs, or feedback? We'd love to hear from you.</p>
+        <p class="support-email"><a href="mailto:warunacds@gmail.com">warunacds@gmail.com</a></p>
+        <p style="opacity:0.8;font-size:14px;margin-bottom:0;">We typically reply within a couple of days.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Waruna &middot; <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
